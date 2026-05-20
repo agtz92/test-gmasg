@@ -1,0 +1,393 @@
+{
+  "$schema": "gmasg-cms-schema/v1",
+  "description": "Definición de tipos/campos del CMS. Cada sección del sitio se modela como un Singleton (una sola instancia) con sub-colecciones embebidas. Los componentes reutilizables se listan en 'components'. Notación de tipos: string, text (multi-línea), richText (texto largo), enum, int, bool, image, array<T>, ref<T>.",
+
+  "enums": {
+    "OwnerCode": ["C", "G", "A"],
+    "OwnerLabelRole": ["carlos", "guillermo", "shared"],
+    "Severity": ["critical", "warning", "ok"],
+    "DotColor": ["red", "yellow", "green"],
+    "Priority": ["high", "medium", "low", "next-stage"],
+    "PhaseColor": ["accent", "carlos", "guillermo", "yellow"],
+    "Quarter": ["Q1", "Q2", "Q3", "Q4", "Cierre"],
+    "DraftStatus": ["published", "draft"]
+  },
+
+  "components": {
+    "Callout": {
+      "description": "Bloque de texto resaltado con etiqueta corta en negritas.",
+      "fields": {
+        "label": "string",
+        "body":  "text"
+      }
+    },
+    "TwoLineTitle": {
+      "description": "Título partido en dos líneas (h1 visual con <br>).",
+      "fields": {
+        "line1": "string",
+        "line2": "string"
+      }
+    },
+    "PlaceholderBlock": {
+      "description": "Tarjeta gris para secciones en definición (TrailCam, Dashboard).",
+      "fields": {
+        "tag":     "string",
+        "heading": "string",
+        "body":    "text",
+        "stamp":   "string"
+      }
+    },
+    "OwnerTag": {
+      "description": "Píldora de responsable.",
+      "fields": {
+        "label": "string",
+        "role":  "enum<OwnerLabelRole>"
+      }
+    },
+    "DiagItem": {
+      "description": "Item de lista con dot de severidad.",
+      "fields": {
+        "tone":  "enum<Severity>",
+        "label": "string",
+        "text":  "text"
+      }
+    }
+  },
+
+  "sections": {
+
+    "01_diagnostico": {
+      "kind": "singleton",
+      "fields": {
+        "id":       { "type": "string", "default": "diagnostico", "readonly": true },
+        "order":    { "type": "int",    "default": 1,             "readonly": true },
+        "number":   { "type": "string", "default": "01" },
+        "label":    "string",
+        "title":    "TwoLineTitle",
+        "subtitle": "text",
+        "callout":  "Callout",
+        "buckets": {
+          "type": "array",
+          "min": 1,
+          "of": {
+            "key":      "enum<Severity>",
+            "tone":     "enum<Severity>",
+            "label":    "string",
+            "dotColor": "enum<DotColor>",
+            "cards": {
+              "type": "array",
+              "of": {
+                "title": "string",
+                "items": "array<string>"
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "02_roles": {
+      "kind": "singleton",
+      "fields": {
+        "id":       { "type": "string", "default": "roles", "readonly": true },
+        "order":    { "type": "int",    "default": 2,       "readonly": true },
+        "number":   "string",
+        "label":    "string",
+        "title":    "TwoLineTitle",
+        "subtitle": "text",
+        "callout":  "Callout",
+        "roles": {
+          "type": "array",
+          "length": 2,
+          "of": {
+            "key":   "enum<OwnerLabelRole>",
+            "name":  "string",
+            "title": "string",
+            "color": "string",
+            "domains": {
+              "type": "array",
+              "of": {
+                "name":             "string",
+                "responsibilities": "array<string>"
+              }
+            }
+          }
+        },
+        "sharedZone": {
+          "type": "object",
+          "fields": {
+            "title": "string",
+            "items": {
+              "type": "array",
+              "of": {
+                "title":  "string",
+                "detail": "text"
+              }
+            }
+          }
+        },
+        "rules": {
+          "type": "object",
+          "fields": {
+            "title": "string",
+            "items": {
+              "type": "array",
+              "of": {
+                "number":   "int",
+                "severity": "enum<Severity>",
+                "text":     "text"
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "03_workflow": {
+      "kind": "singleton",
+      "fields": {
+        "id":       { "type": "string", "default": "workflow", "readonly": true },
+        "order":    { "type": "int",    "default": 3,          "readonly": true },
+        "number":   "string",
+        "label":    "string",
+        "title":    "TwoLineTitle",
+        "subtitle": "text",
+        "stages": {
+          "type": "array",
+          "of": {
+            "number":  "string",
+            "name":    "string",
+            "sub":     "string",
+            "owners":  "array<OwnerTag>",
+            "steps": {
+              "type": "array",
+              "of": {
+                "id":     "string",
+                "title":  "string",
+                "detail": "text",
+                "tool":   { "type": "string", "nullable": true },
+                "owner":  "string"
+              }
+            },
+            "output": "text"
+          }
+        }
+      }
+    },
+
+    "04_ritmo": {
+      "kind": "singleton",
+      "fields": {
+        "id":       { "type": "string", "default": "ritmo", "readonly": true },
+        "order":    { "type": "int",    "default": 4,       "readonly": true },
+        "number":   "string",
+        "label":    "string",
+        "title":    "TwoLineTitle",
+        "subtitle": "text",
+        "callout":  "Callout",
+        "weeklyRhythm": {
+          "type": "array",
+          "length": 5,
+          "of": {
+            "day":       { "type": "string", "enum": ["Lunes","Martes","Miércoles","Jueves","Viernes"] },
+            "highlight": "bool",
+            "events":    "array<string>"
+          }
+        },
+        "biweeklyRituals": {
+          "type": "object",
+          "fields": {
+            "title": "string",
+            "items": "array<DiagItem>"
+          }
+        },
+        "monthlyRituals": {
+          "type": "object",
+          "fields": {
+            "title": "string",
+            "items": "array<DiagItem>"
+          }
+        }
+      }
+    },
+
+    "05_plan": {
+      "kind": "singleton",
+      "fields": {
+        "id":       { "type": "string", "default": "plan", "readonly": true },
+        "order":    { "type": "int",    "default": 5,      "readonly": true },
+        "number":   "string",
+        "label":    "string",
+        "title":    "TwoLineTitle",
+        "subtitle": "text",
+        "callout":  "Callout",
+        "augustNote": {
+          "type": "object",
+          "fields": {
+            "icon":     "string",
+            "headline": "string",
+            "body":     "text"
+          }
+        },
+        "phasesOverview": {
+          "type": "array",
+          "of": {
+            "quarter":     "enum<Quarter>",
+            "period":      "string",
+            "name":        "string",
+            "description": "text",
+            "changes":     "int",
+            "color":       "enum<PhaseColor>"
+          }
+        },
+        "phases": {
+          "type": "array",
+          "of": {
+            "key":         "enum<Quarter>",
+            "phaseNumber": "int",
+            "quarter":     "enum<Quarter>",
+            "period":      "string",
+            "name":        "string",
+            "color":       "enum<PhaseColor>",
+            "months": {
+              "type": "array",
+              "of": {
+                "monthNumber": "string",
+                "monthName":   "string",
+                "title":       "string",
+                "titleBadge":  { "type": "string", "nullable": true },
+                "focus":       "text",
+                "weeks": {
+                  "type": "array",
+                  "of": {
+                    "label": "string",
+                    "title": "string",
+                    "tasks": {
+                      "type": "array",
+                      "of": {
+                        "owner":    "enum<OwnerCode>",
+                        "priority": { "type": "string", "nullable": true },
+                        "text":     "text",
+                        "done":     { "type": "bool", "default": false }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ownerLegend": {
+          "type": "array",
+          "of": {
+            "code":  "enum<OwnerCode>",
+            "label": "string"
+          }
+        }
+      }
+    },
+
+    "06_ia": {
+      "kind": "singleton",
+      "fields": {
+        "id":       { "type": "string", "default": "ia", "readonly": true },
+        "order":    { "type": "int",    "default": 6,    "readonly": true },
+        "number":   "string",
+        "label":    "string",
+        "title":    "TwoLineTitle",
+        "subtitle": "text",
+        "callout":  "Callout",
+        "useCases": {
+          "type": "array",
+          "of": {
+            "need":          "string",
+            "tools":         "array<string>",
+            "priority":      "enum<Priority>",
+            "justification": "text"
+          }
+        },
+        "stackLayers": {
+          "type": "array",
+          "length": 3,
+          "of": {
+            "title": "string",
+            "color": "string",
+            "items": {
+              "type": "array",
+              "of": {
+                "tone":        "enum<Severity>",
+                "name":        "string",
+                "description": "text"
+              }
+            }
+          }
+        },
+        "closingNote": "Callout"
+      }
+    },
+
+    "07_trailcam": {
+      "kind": "singleton",
+      "fields": {
+        "id":          { "type": "string", "default": "trailcam", "readonly": true },
+        "order":       { "type": "int",    "default": 7,          "readonly": true },
+        "number":      "string",
+        "label":       "string",
+        "status":      "enum<DraftStatus>",
+        "title":       "TwoLineTitle",
+        "subtitle":    "text",
+        "placeholder": "PlaceholderBlock"
+      }
+    },
+
+    "08_dashboard": {
+      "kind": "singleton",
+      "fields": {
+        "id":          { "type": "string", "default": "dashboard", "readonly": true },
+        "order":       { "type": "int",    "default": 8,           "readonly": true },
+        "number":      "string",
+        "label":       "string",
+        "status":      "enum<DraftStatus>",
+        "title":       "TwoLineTitle",
+        "subtitle":    "text",
+        "placeholder": "PlaceholderBlock"
+      }
+    }
+  },
+
+  "globalSettings": {
+    "kind": "singleton",
+    "fields": {
+      "brand":            "string",
+      "documentTitle":    "string",
+      "subtitle":         "string",
+      "version":          "string",
+      "releaseDate":      "string",
+      "horizon":          "string",
+      "confidentiality":  "string",
+      "logo":             "image",
+      "footer": {
+        "type": "object",
+        "fields": {
+          "left":   "string",
+          "center": "string",
+          "right":  "string"
+        }
+      },
+      "navigation": {
+        "type": "array",
+        "of": {
+          "id":    "string",
+          "label": "string"
+        }
+      },
+      "theme": {
+        "type": "object",
+        "fields": {
+          "tokens": "object",
+          "fonts":  "object"
+        }
+      }
+    }
+  }
+}

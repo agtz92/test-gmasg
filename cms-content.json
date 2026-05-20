@@ -1,0 +1,895 @@
+{
+  "$schema": "gmasg-plan-estrategico/v1",
+  "site": {
+    "brand": "g + g arquitectos",
+    "documentTitle": "Plan Estratégico Operacional 2026",
+    "subtitle": "Carlos & Guillermo",
+    "version": "2.0",
+    "releaseDate": "Abril 2026",
+    "horizon": "2 meses",
+    "confidentiality": "Confidencial",
+    "footer": {
+      "left": "g + g arquitectos — Plan Estratégico Operacional 2026",
+      "center": "Marzo 2026 — Confidencial",
+      "right": "Carlos & Guillermo"
+    },
+    "theme": {
+      "tokens": {
+        "accent": "Rojo despacho (acento principal)",
+        "carlos": "Azul (Carlos)",
+        "guillermo": "Verde (Guillermo)",
+        "yellow": "Amarillo (advertencia / cierre)"
+      },
+      "fonts": {
+        "display": "Cormorant Garamond (serif)",
+        "body": "Gotham / Helvetica Neue",
+        "mono": "Space Mono"
+      }
+    },
+    "navigation": [
+      { "id": "diagnostico", "label": "01 Diagnóstico" },
+      { "id": "roles",       "label": "02 Roles & Organigrama" },
+      { "id": "workflow",    "label": "03 Workflow" },
+      { "id": "ritmo",       "label": "04 Ritmo Operativo" },
+      { "id": "plan",        "label": "05 Plan 2026" },
+      { "id": "ia",          "label": "06 Stack de IA" },
+      { "id": "trailcam",    "label": "07 TrailCam" },
+      { "id": "dashboard",   "label": "08 Dashboard" }
+    ]
+  },
+
+  "sections": {
+
+    "01_diagnostico": {
+      "id": "diagnostico",
+      "order": 1,
+      "number": "01",
+      "label": "Diagnóstico",
+      "title": { "line1": "Estado actual", "line2": "del despacho" },
+      "subtitle": "Siete años de operación, más de $75M en obra construida y cero estructura formal. El problema no es de capacidad —es de sistema. Lo que sigue es un diagnóstico sin filtros de las áreas críticas.",
+      "callout": {
+        "label": "Observación directora",
+        "body": "Operan en modo reactivo permanente. Cada semana apagan incendios que no existirían con protocolos básicos. El objetivo de los próximos 2 meses no es transformar el despacho, es poner cimientos que paren la hemorragia de tiempo y dinero."
+      },
+      "buckets": [
+        {
+          "key": "critical",
+          "tone": "critical",
+          "label": "Crítico — Atender de inmediato",
+          "dotColor": "red",
+          "cards": [
+            {
+              "title": "Estructura & Roles",
+              "items": [
+                "Sin división de responsabilidades formal — ambos hacen todo",
+                "El cliente no sabe a quién buscar para qué",
+                "Decisiones de adendum sin responsable claro",
+                "Visitas de obra duplicadas sin valor añadido"
+              ]
+            },
+            {
+              "title": "Control Financiero",
+              "items": [
+                "Excel con bugs activos —datos no confiables",
+                "Tickets perdidos = gastos sin registro = pérdidas",
+                "Efectivo de obras mezclado sin separación",
+                "Casas de materiales con control diferente al propio"
+              ]
+            },
+            {
+              "title": "Comunicación",
+              "items": [
+                "Cambios en obra verbales, sin registro escrito",
+                "Maestro de obra contacta a cualquiera de los dos",
+                "Proveedores sin canal formal —acuerdos de palabra",
+                "Reuniones sin minuta = compromisos que \"no se dijeron\""
+              ]
+            }
+          ]
+        },
+        {
+          "key": "warning",
+          "tone": "warning",
+          "label": "Advertencia — Mejorar en 60 días",
+          "dotColor": "yellow",
+          "cards": [
+            {
+              "title": "Diseño & Entregas",
+              "items": [
+                "El cliente firma planos sin entender qué firma",
+                "Sin catálogo de acabados = cambios infinitos en obra",
+                "Diseño aprobado no se respeta al 100%",
+                "Tramitología fuera del proceso formal de cotización"
+              ]
+            },
+            {
+              "title": "Vicios Ocultos",
+              "items": [
+                "Sin protocolo de atención post-entrega",
+                "Pendientes que se posponen semana tras semana",
+                "Deterioran relación con clientes pasados",
+                "Sin catálogo de detalles para prevenir recurrencias"
+              ]
+            },
+            {
+              "title": "Prospección",
+              "items": [
+                "100% dependencia de referencias del círculo social",
+                "Sin presentación de despacho estandarizada",
+                "Sin brief de cliente formal",
+                "Amistad con clientes complica manejo de conflictos"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ok",
+          "tone": "ok",
+          "label": "Funciona — Mantener y no tocar",
+          "dotColor": "green",
+          "cards": [
+            {
+              "title": "Tres Pilares",
+              "items": [
+                "Calidad / Tiempo / Dinero como marco conceptual",
+                "Adendums para cambios en obra",
+                "Avances quincenales con desglose financiero",
+                "Jueves de obra conjunto"
+              ]
+            },
+            {
+              "title": "Red de Proveedores",
+              "items": [
+                "Relación sólida con despacho estructural (Revit)",
+                "Proveedores clave identificados y confiables",
+                "Crédito en casas de materiales",
+                "Control de mano de obra semanal"
+              ]
+            },
+            {
+              "title": "Diferenciación",
+              "items": [
+                "+20 proyectos construidos y $75M de obra",
+                "Identidad de diseño contemporáneo mexicana",
+                "Apertura real a integrar tecnología e IA",
+                "Filosofía de transparencia con el cliente"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    "02_roles": {
+      "id": "roles",
+      "order": 2,
+      "number": "02",
+      "label": "Roles & Organigrama",
+      "title": { "line1": "División de", "line2": "responsabilidades" },
+      "subtitle": "La regla de oro: si ambos son responsables, nadie es responsable. La división propuesta respeta las fortalezas naturales de cada uno y distribuye carga laboral de manera equitativa según la fase del proyecto.",
+      "callout": {
+        "label": "Principio operativo",
+        "body": "Todo contacto externo tiene un punto de contacto único. El maestro de obra llama a Carlos. Los proveedores de acabados hablan con Guillermo. El cliente sabe a quién buscar según el tema. Esto no es una limitación —es el único sistema que funciona."
+      },
+      "roles": [
+        {
+          "key": "carlos",
+          "name": "Carlos",
+          "title": "Director de Proyecto & Finanzas",
+          "color": "carlos",
+          "domains": [
+            {
+              "name": "Diseño",
+              "responsibilities": [
+                "Diseño conceptual de planta (AutoCAD)",
+                "Modelado SketchUp",
+                "Inicio formal de todo nuevo proyecto",
+                "Revisión de compatibilidad constructiva en planos"
+              ]
+            },
+            {
+              "name": "Control de Obra",
+              "responsibilities": [
+                "Único canal con maestro de obra (WhatsApp)",
+                "Único canal con casas de materiales",
+                "Pedidos de material",
+                "Supervisión obra negra y gris (albañiles, plomería, eléctrico)",
+                "Metas semanales al maestro de obra (avance fotográfico y explicación)",
+                "Gestión de avances quincenales (fotos + presentación)"
+              ]
+            },
+            {
+              "name": "Finanzas",
+              "responsibilities": [
+                "Control de Excel de obra semanal",
+                "Flujograma y desviaciones de presupuesto",
+                "Solicitudes de pago al cliente",
+                "Control de caja chica y efectivo por obra",
+                "Presupuesto y cronograma de construcción",
+                "Contabilidad interna GmasG"
+              ]
+            },
+            {
+              "name": "Empresa",
+              "responsibilities": [
+                "Administración de gastos fijos de oficina",
+                "Coordinación con contador",
+                "Bodega y activos (maquinaria, cimbra)"
+              ]
+            },
+            {
+              "name": "Tramitología",
+              "responsibilities": [
+                "Tramitología municipal (licencia de construcción, terminación de obra)",
+                "Tramitología IMSS (registro de obra, altas y bajas de trabajadores)",
+                "Tramitología con CAD (gestoría con Comité y administración)"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "guillermo",
+          "name": "Guillermo",
+          "title": "Director de Diseño & Relaciones",
+          "color": "guillermo",
+          "domains": [
+            {
+              "name": "Diseño & Visualización",
+              "responsibilities": [
+                "Representaciones gráficas para proveedores",
+                "Renders y visualizaciones para cliente",
+                "Desarrollo BIM (Revit)",
+                "Presentaciones de despacho y avances (Canva + IA)",
+                "Catálogo de acabados (creación y actualización)"
+              ]
+            },
+            {
+              "name": "Relación con Cliente",
+              "responsibilities": [
+                "Primer punto de contacto en prospección (clientes por canales externos)",
+                "Presentación de despacho en primera reunión",
+                "Comunicación de cambios de diseño al cliente"
+              ]
+            },
+            {
+              "name": "Obra Blanca & Acabados",
+              "responsibilities": [
+                "Supervisión y coordinación de acabados",
+                "Canal principal con proveedores especializados",
+                "Resolución de problemas en obra (imprevistos)",
+                "Coordinación: cocinas, closets, cancelería, herrero, pintura"
+              ]
+            },
+            {
+              "name": "Empresa",
+              "responsibilities": [
+                "Portafolio digital y presencia de marca",
+                "Integración de herramientas IA al flujo",
+                "Búsqueda activa de nuevos proveedores"
+              ]
+            },
+            {
+              "name": "Vicios Ocultos",
+              "responsibilities": [
+                "Recibir y registrar el reporte del vicio: qué falló, cuándo y dónde",
+                "Evaluar origen: ¿garantía del despacho o del proveedor externo?",
+                "Definir fecha de atención con el cliente — sin posponer",
+                "Coordinar al proveedor externo responsable de la corrección",
+                "Informar a Carlos con precisión qué debe ejecutar la mano de obra",
+                "Carlos supervisa la ejecución en obra y confirma cierre a Guillermo",
+                "Guillermo notifica al cliente el cierre formal del vicio"
+              ]
+            }
+          ]
+        }
+      ],
+      "sharedZone": {
+        "title": "Zona de responsabilidad compartida — requieren presencia de ambos",
+        "items": [
+          { "title": "Junta Lunes", "detail": "Día a Día + pendientes + asignación de responsables para la semana" },
+          { "title": "Jueves de Obra", "detail": "Visita conjunta semanal — alineación técnica y estética" },
+          { "title": "Decisión de Adendum", "detail": "Carlos lidera el análisis de impacto; Guillermo valida viabilidad" },
+          { "title": "Cierre de Presupuesto", "detail": "Carlos elabora, Guillermo revisa para detectar omisiones" },
+          { "title": "Junta de Entrega Final", "detail": "Ambos presentes, ambos firman satisfacción con cliente" },
+          { "title": "Decisiones de Diseño Mayor", "detail": "Sin veto individual — si hay desacuerdo, cede quien propuso el cambio" }
+        ]
+      },
+      "rules": {
+        "title": "Reglas operativas de la división de roles",
+        "items": [
+          { "number": 1, "severity": "critical", "text": "El maestro de obra y los albañiles sólo contactan a Carlos. Guillermo no resuelve pedidos de material." },
+          { "number": 2, "severity": "critical", "text": "Los proveedores de acabados (herrero, pintura, closets, cancelería) tienen a Guillermo como punto de contacto." },
+          { "number": 3, "severity": "critical", "text": "Todo cambio acordado —con cliente o con proveedor— se documenta por correo ese mismo día. WhatsApp no es registro oficial." },
+          { "number": 4, "severity": "warning",  "text": "Cualquier compromiso de presupuesto o adendum lo aprueba Carlos antes de comunicarse al cliente." },
+          { "number": 5, "severity": "warning",  "text": "Si uno de los dos visita la obra fuera del jueves, reporta por escrito en el Día a Día antes de las 9pm." },
+          { "number": 6, "severity": "warning",  "text": "La gestión de oficina (GmasG como empresa) es tarea explícita del lunes —no queda subordinada a las obras." },
+          { "number": 7, "severity": "critical", "text": "No se acepta ningún cambio solicitado por el cliente —por mínimo que sea— sin antes analizar si afecta alguno de los tres pilares: Calidad, Tiempo o Dinero. Si afecta, se genera adendum antes de ejecutar." }
+        ]
+      }
+    },
+
+    "03_workflow": {
+      "id": "workflow",
+      "order": 3,
+      "number": "03",
+      "label": "Workflow",
+      "title": { "line1": "Flujo de trabajo", "line2": "por etapas" },
+      "subtitle": "Tres etapas secuenciales con outputs formales que deben firmarse antes de avanzar. La firma no es un formalismo —es el único mecanismo que detiene los cambios infinitos y protege los honorarios.",
+      "stages": [
+        {
+          "number": "01",
+          "name": "Prospección & Venta",
+          "sub": "Desde contacto inicial hasta contrato de diseño firmado",
+          "owners": [
+            { "label": "Guillermo lidera", "role": "guillermo" },
+            { "label": "Carlos apoya",     "role": "carlos" }
+          ],
+          "steps": [
+            { "id": "1.1", "title": "Contacto inicial & calificación", "detail": "Guillermo recibe la referencia o el contacto. Evaluación básica: ¿Es el tipo de proyecto que queremos tomar? ¿NSE compatible con nuestra especialidad?", "tool": null, "owner": "G" },
+            { "id": "1.2", "title": "Primera reunión — Presentación de despacho", "detail": "Ambos presentes. Guillermo presenta el despacho con material estandarizado (Canva). Se muestra portafolio, proceso, pilares y diferenciadores. Duración máxima: 45 min.", "tool": "Canva deck estandarizado + portafolio Drive", "owner": "Ambos" },
+            { "id": "1.3", "title": "Brief formal del cliente", "detail": "Guillermo aplica formulario estructurado (Google Forms): programa de necesidades, referencias visuales, terreno, presupuesto estimado, plazos. Esto elimina la reunión sin rumbo.", "tool": "Google Forms → respuestas a Drive automáticamente", "owner": "G" },
+            { "id": "1.4", "title": "Análisis paramétrico de costo", "detail": "Carlos estima costo de construcción basado en m² y programa. No es un presupuesto —es una validación de viabilidad antes de invertir tiempo en diseño.", "tool": "Google Sheets con base de datos de proyectos anteriores", "owner": "C" },
+            { "id": "1.5", "title": "Moodboard de referencia", "detail": "Guillermo elabora moodboard con las referencias del cliente más la propuesta de lenguaje del despacho. Sirve para alinear expectativas antes de pagar diseño.", "tool": "Canva + Gemini para composición rápida", "owner": "G" },
+            { "id": "1.6", "title": "Cotización de Diseño & firma de contrato", "detail": "Carlos elabora la cotización con alcances claros: qué incluye la Etapa 2, entregables, tiempos y honorarios. Guillermo revisa. Se presenta al cliente con fecha límite de aceptación.", "tool": "Plantilla Google Docs + firma digital (Adobe Sign)", "owner": "C" }
+          ],
+          "output": "Contrato de Diseño firmado digitalmente + Brief completo guardado en Drive + Moodboard aprobado"
+        },
+        {
+          "number": "02",
+          "name": "Diseño & Pre-construcción",
+          "sub": "Desde concepto hasta paquete ejecutivo completo y firmado",
+          "owners": [
+            { "label": "Carlos conceptual",    "role": "carlos" },
+            { "label": "Guillermo ejecución",  "role": "guillermo" }
+          ],
+          "steps": [
+            { "id": "2.1", "title": "Diseño conceptual de planta", "detail": "Carlos desarrolla la planta base en AutoCAD. Enfoque en funcionalidad y distribución. Primera iteración interna antes de mostrar al cliente.", "tool": "AutoCAD", "owner": "C" },
+            { "id": "2.2", "title": "Levantamiento 3D y renders de concepto", "detail": "Guillermo levanta el modelo en SketchUp/Revit de forma paralela. Los renders de concepto se presentan al cliente mediante correo con link de Canva —no por WhatsApp.", "tool": "Revit + SketchUp + Gemini para renders sobre fotos", "owner": "G" },
+            { "id": "2.3", "title": "Ciclos de revisión con cliente (máximo 3)", "detail": "Guillermo coordina las revisiones. Cada revisión se envía por correo con un formulario de feedback. Los cambios verbales se confirman por escrito antes de ejecutarse. Límite de 3 ciclos incluidos en honorarios.", "tool": "Correo formal + Google Forms de feedback", "owner": "G" },
+            { "id": "2.4", "title": "Aprobación de diseño — FIRMA OBLIGATORIA", "detail": "El cliente firma digitalmente los planos y renders aprobados. Esta firma congela el diseño. Cualquier cambio posterior genera adendum automático. Sin firma, no se avanza a planos ejecutivos.", "tool": "Adobe Sign / DocuSign", "owner": "Ambos" },
+            { "id": "2.5", "title": "Catálogo de acabados — firmado desde diseño", "detail": "Guillermo elabora catálogo completo: pisos, muros, manerales, ventanas, puertas, muebles incluidos, colores, accesorios. El cliente selecciona y firma. Este documento es el contrato de lo que se construirá. Cualquier desviación en obra = adendum.", "tool": "Google Sheets + Canva visual + Adobe Sign", "owner": "G" },
+            { "id": "2.6", "title": "Planos ejecutivos en Revit", "detail": "Guillermo desarrolla el paquete completo de planos arquitectónicos. Coordinación con despacho estructural en BIM. Los cambios de ingeniería se documentan en Revit y se pasan en un solo batch semanal al estructural —no de forma fragmentada.", "tool": "Revit (ambos despachos)", "owner": "G" },
+            { "id": "2.7", "title": "Presupuesto, cronograma y flujograma", "detail": "Carlos elabora el presupuesto base sobre el catálogo de conceptos cerrado. Guillermo revisa para detectar omisiones. Cronograma de obra con hitos. Flujograma de pagos alineado al cronograma.", "tool": "Google Sheets con plantilla base GmasG", "owner": "C" },
+            { "id": "2.8", "title": "Tramitología y licencia de construcción", "detail": "Carlos gestiona o coordina la gestión de licencia. Se incluye en la cotización de Etapa 3 con costo y tiempo claros. No se inicia construcción sin licencia en regla.", "tool": null, "owner": "C" }
+          ],
+          "output": "Paquete ejecutivo firmado + Catálogo de acabados firmado + Presupuesto firmado + Cronograma + Flujograma + Licencia de construcción"
+        },
+        {
+          "number": "03",
+          "name": "Construcción & Entrega",
+          "sub": "Desde primer día de obra hasta entrega y firma de satisfacción",
+          "owners": [
+            { "label": "Carlos: obra negra/gris", "role": "carlos" },
+            { "label": "Guillermo: acabados",    "role": "guillermo" }
+          ],
+          "steps": [
+            { "id": "3.1", "title": "Kick-off de obra — Reunión inicial con maestro", "detail": "Carlos presenta el cronograma y las metas del primer mes al maestro de obra. Se define el protocolo de comunicación: pedidos de material el miércoles, dudas técnicas por correo/WhatsApp solo a Carlos.", "tool": null, "owner": "C" },
+            { "id": "3.2", "title": "Control semanal — Lunes de obra", "detail": "Carlos vacía gastos de la semana en Excel. Revisión de desviaciones. Flujograma del mes. Solicitud de pagos al cliente si aplica. Duración máxima: 90 min. Guillermo revisa resumen y valida.", "tool": "Google Sheets + Gemini para captura de tickets", "owner": "C" },
+            { "id": "3.3", "title": "Pedido de material — Miércoles", "detail": "El maestro de obra entrega su pedido completo el martes por la tarde (formato por escrito). Carlos lo revisa y hace el pedido a la casa de materiales el miércoles por la mañana. Sin pedidos fuera de protocolo.", "tool": "Formato de pedido semanal en Google Forms", "owner": "C" },
+            { "id": "3.4", "title": "Visita conjunta — Jueves de obra", "detail": "Ambos presenten. Carlos revisa avance en estructura vs cronograma y detecta anticipadamente problemas constructivos. Guillermo revisa calidad de acabados y coordina con proveedores. Decisiones tomadas en obra se registran ese mismo día en el Día a Día.", "tool": null, "owner": "Ambos" },
+            { "id": "3.5", "title": "Avance quincenal al cliente", "detail": "Guillermo: compila fotos de avance y arma presentación visual (Canva). Carlos: genera resumen financiero, desviaciones y próximos pagos. Se envía por correo con solicitud de firma digital de recibido.", "tool": "Canva template + Sheets + correo formal + Adobe Sign", "owner": "C números / G visual" },
+            { "id": "3.6", "title": "Pre-entrega — Revisión de vicios y detalles", "detail": "Dos semanas antes de entrega: recorrido estructurado con checklist de detalles. Los vicios detectados se registran y se asigna fecha de corrección. Guillermo lidera, Carlos registra en formato.", "tool": "Checklist en Google Sheets compartido", "owner": "G lidera" },
+            { "id": "3.7", "title": "Entrega formal & firma de satisfacción", "detail": "Ambos presentes. Se entrega dossier final: planos as-built, manual de mantenimiento básico, garantías de proveedores. El cliente firma el acta de entrega y recepción —esto cierra el proyecto formalmente.", "tool": "Adobe Sign + dossier en Drive compartido con cliente", "owner": "Ambos" }
+          ],
+          "output": "Acta de entrega firmada + Dossier as-built en Drive + Planos finales archivados + Lista de vicios documentada (si aplica)"
+        }
+      ]
+    },
+
+    "04_ritmo": {
+      "id": "ritmo",
+      "order": 4,
+      "number": "04",
+      "label": "Ritmo Operativo",
+      "title": { "line1": "El calendario", "line2": "que no cambia" },
+      "subtitle": "La disciplina operativa no surge de buenas intenciones —surge de rituales fijos que se respetan incluso cuando hay presión. Estos son los bloques no negociables de la semana.",
+      "callout": {
+        "label": "Principio",
+        "body": "La mayoría de los problemas de GmasG ocurren porque las cosas se hacen \"cuando hay tiempo\". El tiempo para las cosas importantes hay que agendarlo antes de que lo ocupen las urgencias."
+      },
+      "weeklyRhythm": [
+        {
+          "day": "Lunes",
+          "highlight": true,
+          "events": [
+            "09:00 — Junta Día a Día (máx 60 min)",
+            "10:00 — Carlos: llenado Excel de obra",
+            "12:00 — Guillermo: revisión avances diseño",
+            "Tarde — Tiempo de oficina / empresa GmasG"
+          ]
+        },
+        {
+          "day": "Martes",
+          "highlight": false,
+          "events": [
+            "Maestro entrega pedido de material",
+            "Guillermo: trabajo en diseño / Revit",
+            "Carlos: gestión financiera, cotizaciones",
+            "Reuniones de diseño con cliente (si aplica)"
+          ]
+        },
+        {
+          "day": "Miércoles",
+          "highlight": true,
+          "events": [
+            "Carlos: pedidos de material a casas",
+            "Carlos: solicitudes de pago a clientes",
+            "Guillermo: coord. proveedores acabados",
+            "Trabajo de diseño y planos"
+          ]
+        },
+        {
+          "day": "Jueves",
+          "highlight": true,
+          "events": [
+            "Visita conjunta de obra (mañana)",
+            "Carlos: registro en Día a Día post-visita",
+            "Guillermo: fotos para avance quincenal",
+            "Tarde: trabajo despacho"
+          ]
+        },
+        {
+          "day": "Viernes",
+          "highlight": false,
+          "events": [
+            "Cierre de semana en Día a Día",
+            "Avances quincenales (si es semana par)",
+            "Trabajo de diseño y empresa",
+            "Tareas de empresa GmasG"
+          ]
+        }
+      ],
+      "biweeklyRituals": {
+        "title": "Rituales Quincenales",
+        "items": [
+          { "tone": "ok", "label": "Avance al cliente",                "text": "Días 1 y 15 del mes. Carlos genera resumen financiero, Guillermo arma presentación visual. Sale por correo con firma de recibido." },
+          { "tone": "ok", "label": "Solicitud de transferencias",      "text": "Junto al avance. Lista de proveedores a pagar, datos bancarios, montos. El cliente transfiere directamente." },
+          { "tone": "ok", "label": "Revisión de catálogo de acabados", "text": "Guillermo verifica que lo que se está instalando coincide con lo firmado. Cambios = adendum inmediato." }
+        ]
+      },
+      "monthlyRituals": {
+        "title": "Rituales Mensuales",
+        "items": [
+          { "tone": "warning", "label": "Revisión de empresa GmasG",  "text": "Primer lunes del mes. Gastos fijos, utilidades, honorarios, estado de obra vs empresa. 30 minutos, sin excusas." },
+          { "tone": "warning", "label": "Atención de vicios ocultos", "text": "Un día al mes designado exclusivamente para atender vicios de obras entregadas. No se pospone. Guillermo coordina, Carlos ejecuta o supervisa." },
+          { "tone": "warning", "label": "Revisión de proveedores",    "text": "¿Hay algún proveedor que está fallando? ¿Hay necesidad de buscar nuevos? Guillermo lo evalúa y reporta en junta mensual." }
+        ]
+      }
+    },
+
+    "05_plan": {
+      "id": "plan",
+      "order": 5,
+      "number": "05",
+      "label": "Plan Anual",
+      "title": { "line1": "Hoja de ruta", "line2": "2026 completo" },
+      "subtitle": "48 cambios distribuidos en 9 meses, 4 trimestres, 3 fases. El criterio de secuencia es estricto: no se automatiza lo que no está estructurado, y no se crece sobre lo que no está consolidado. Cada trimestre construye sobre el anterior.",
+      "callout": {
+        "label": "Advertencia",
+        "body": "Este plan tiene 48 cambios identificados. Eso no significa hacer 48 cosas a la vez. Significa tener claridad total de a dónde va el despacho y ejecutar en el orden correcto. Los trimestres son la unidad mínima de revisión —no las semanas."
+      },
+      "augustNote": {
+        "icon": "⚠",
+        "headline": "Agosto — Capacidad reducida de Carlos.",
+        "body": "Carlos tendrá disponibilidad muy limitada durante agosto por nacimiento de su hijo. Las tareas de ese mes están asignadas principalmente a Guillermo o son de bajo esfuerzo para Carlos. Septiembre retoma el ritmo normal gradualmente."
+      },
+      "phasesOverview": [
+        { "quarter": "Q2", "period": "ABR–JUN", "name": "Estructura",      "description": "Roles, protocolos y documentos base. Nada funciona sin esto.",                              "changes": 18, "color": "accent" },
+        { "quarter": "Q3", "period": "JUL–SEP", "name": "Automatización",  "description": "IA, dossier de entrega y flujo profesionalizado. Agosto ajustado por Carlos.",            "changes": 13, "color": "carlos" },
+        { "quarter": "Q4", "period": "OCT–NOV", "name": "Consolidación",   "description": "Catálogo de detalles, post-entrega y calidad del producto final.",                       "changes": 10, "color": "guillermo" },
+        { "quarter": "Cierre", "period": "DIC",  "name": "Crecimiento",     "description": "Prospección activa, marca y estrategia 2027.",                                            "changes": 8,  "color": "yellow" }
+      ],
+      "phases": [
+        {
+          "key": "Q2",
+          "phaseNumber": 1,
+          "quarter": "Q2",
+          "period": "ABRIL–JUNIO 2026",
+          "name": "Estructura",
+          "color": "accent",
+          "months": [
+            {
+              "monthNumber": "04",
+              "monthName": "ABRIL",
+              "title": "Cimientos Urgentes",
+              "focus": "Todo lo que no puede esperar: roles, canales, Drive, proveedores fallidos, firma digital y Sheets auditado",
+              "weeks": [
+                {
+                  "label": "Semana 1–2 · 1–11 Abril",
+                  "title": "Roles, Canales & Drive",
+                  "tasks": [
+                    { "owner": "A", "text": "Firmar internamente el documento de roles — compromiso verbal no cuenta" },
+                    { "owner": "C", "text": "Notificar maestro de obra y albañiles: sólo Carlos para material y dudas técnicas" },
+                    { "owner": "G", "text": "Notificar a proveedores de acabados: Guillermo es el único punto de contacto" },
+                    { "owner": "A", "text": "Regla activa: todo acuerdo verbal se confirma por correo el mismo día" },
+                    { "owner": "C", "text": "Reactivar grupo WhatsApp de tickets — Carlos administrador y único responsable" },
+                    { "owner": "G", "text": "Reactivar grupo WhatsApp de fotos de obra — Guillermo administrador" },
+                    { "owner": "A", "text": "Definir y ejecutar arquitectura de carpetas del Drive: por proyecto + por área (diseño · obra · finanzas · empresa) — este desorden cuesta tiempo activo en cada proyecto" }
+                  ]
+                },
+                {
+                  "label": "Semana 1–2 · 1–11 Abril — ACCIÓN INMEDIATA",
+                  "title": "Proveedores Fallidos",
+                  "tasks": [
+                    { "owner": "G", "text": "Sustituir Raúl Rentería: cesar relación, buscar reemplazo con criterios definidos — tiempo de respuesta, capacidad de cotizar por escrito, referencias verificadas" },
+                    { "owner": "G", "text": "Sustituir Omar Guerrero: mismo proceso. No iniciar ningún proyecto nuevo con él." },
+                    { "owner": "C", "text": "Buscar y validar proveedor de material eléctrico — al menos 2 opciones antes de fin de abril" },
+                    { "owner": "C", "text": "Buscar y validar proveedor de tablarocas — al menos 2 opciones antes de fin de abril" },
+                    { "owner": "G", "text": "Buscar y validar pintores y piseros — al menos 2 opciones por categoría antes de fin de abril" }
+                  ]
+                },
+                {
+                  "label": "Semana 3–4 · 14–25 Abril",
+                  "title": "Firma Digital, Efectivo & Sheets",
+                  "tasks": [
+                    { "owner": "A", "text": "Activar Adobe Sign — firma digital para planos aprobados, catálogos y actas de entrega" },
+                    { "owner": "A", "text": "Protocolo de efectivo por obra: monto de caja chica, quién la repone, cuándo y cómo se registra cada salida" },
+                    { "owner": "C", "text": "Auditar el Google Sheets de obra: corregir fórmulas rotas, verificar que cada gasto esté en su partida real y que los totales cuadren sin intervención manual" },
+                    { "owner": "C", "priority": "PRIORIDAD MÁXIMA", "text": "Crear archivo separado de control financiero de la empresa GmasG — sueldos, gastos fijos, honorarios cobrados. No mezclarlo con las obras. Sin este archivo no hay claridad del estado real de la empresa." }
+                  ]
+                },
+                {
+                  "label": "Semana 3–4 · 14–25 Abril",
+                  "title": "Herramientas de Venta & Portafolio",
+                  "tasks": [
+                    { "owner": "G", "text": "Presentación de despacho estandarizada en Canva — 11 slides: portada · quiénes somos · los tres pilares · proceso en 3 etapas · 3 proyectos de portafolio · materiales vanguardistas · tecnología e IA · cómo se cotiza · próximos pasos" },
+                    { "owner": "G", "text": "Google Form de brief de cliente: programa, terreno, presupuesto estimado, referencias, plazo" },
+                    { "owner": "C", "text": "Organizar Drive de portafolio por proyecto. Identificar proyectos con fotos insuficientes o de mala calidad — Carlos agenda retoma fotográfica en cada uno" },
+                    { "owner": "C", "text": "Plantilla de cotización Etapa 2 en Google Docs: alcances, entregables, revisiones incluidas, honorarios y tiempos" }
+                  ]
+                }
+              ]
+            },
+            {
+              "monthNumber": "05",
+              "monthName": "MAYO",
+              "title": "Diseño Blindado, Contrato & Tramitología",
+              "focus": "Documentos que protegen el presupuesto, el diseño y la relación legal con el cliente",
+              "weeks": [
+                {
+                  "label": "Semana 1–2 · 28 Abr–9 Mayo",
+                  "title": "Catálogo, Adendum & Contrato",
+                  "tasks": [
+                    { "owner": "G", "text": "Catálogo de Acabados base: pisos, muros, manerales, ventanas, puertas, muebles incluidos, colores, accesorios — formato Sheets + visual Canva para presentar al cliente" },
+                    { "owner": "C", "text": "Template de adendum: cambio solicitado / impacto en costo / impacto en tiempo / firma del cliente" },
+                    { "owner": "G", "text": "Google Form de solicitud formal de cambios — elimina los pedidos informales por WhatsApp" },
+                    { "owner": "A", "text": "Revisar contrato de obra con el abogado: verificar que el lenguaje cubra el proceso actual — adendums, catálogo de acabados firmado, firma de planos, causales de retraso y política de vicios ocultos" }
+                  ]
+                },
+                {
+                  "label": "Semana 3–4 · 12–23 Mayo",
+                  "title": "Construcción, Tramitología & Portafolio",
+                  "tasks": [
+                    { "owner": "C", "text": "Formato de pedido semanal de materiales: maestro entrega martes, Carlos ejecuta miércoles — sin excepciones" },
+                    { "owner": "C", "text": "Formato de metas semanales para maestro de obra — alineado al cronograma del proyecto" },
+                    { "owner": "C", "text": "Integrar tramitología en la cotización de Etapa 2: requisitos, tiempos y costos de licencia en Querétaro. El cliente paga ese tiempo. Regla: no inicia Etapa 3 sin licencia." },
+                    { "owner": "C", "text": "Carlos retoma fotos de proyectos con material insuficiente identificados en Abril" }
+                  ]
+                }
+              ]
+            },
+            {
+              "monthNumber": "06",
+              "monthName": "JUNIO",
+              "title": "Finanzas GmasG & Retrospectiva Q2",
+              "focus": "Separar dinero empresa y obras. Cerrar el trimestre con evaluación honesta de qué funcionó.",
+              "weeks": [
+                {
+                  "label": "Semana 1–2 · 26 May–6 Jun",
+                  "title": "Control Financiero GmasG",
+                  "tasks": [
+                    { "owner": "C", "text": "Base de datos de proveedores actualizada: especialidad, datos bancarios, historial de calidad, calificación 1–5" },
+                    { "owner": "C", "text": "Reunión formal con contador: revisar estructura fiscal actual y si la forma en que reciben pagos de clientes está bien documentada" },
+                    { "owner": "G", "text": "Carta-acuerdo básica para proveedores informales clave (Mariano, José Luis, Miguel Soto): alcance, precio, tiempo, penalización por retraso" }
+                  ]
+                },
+                {
+                  "label": "Semana 3–4 · 9–20 Jun",
+                  "title": "Cierre Q2 & Retrospectiva",
+                  "tasks": [
+                    { "owner": "A", "text": "Junta retrospectiva Q2 (2 hrs): recorrer los 18 cambios — ¿cuáles se implementaron y sostuvieron? ¿cuáles se abandonaron y por qué?" },
+                    { "owner": "A", "text": "Evaluar si la división de roles se respeta — ajustar donde haya fricciones reales sin culpas" },
+                    { "owner": "A", "text": "Primer día formal de atención a vicios ocultos: listar TODOS los pendientes de obras entregadas, clasificar por urgencia e impacto en la relación con ese cliente, asignar fecha concreta a cada uno" },
+                    { "owner": "A", "text": "Definir 3 objetivos concretos y medibles para Q3 — p.ej.: \"catálogo activo en proyecto X\", \"avance quincenal en menos de 2 hrs\", \"2 nuevos proveedores validados por categoría\"" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "Q3",
+          "phaseNumber": 2,
+          "quarter": "Q3",
+          "period": "JULIO–SEPTIEMBRE 2026",
+          "name": "Automatización",
+          "color": "carlos",
+          "months": [
+            {
+              "monthNumber": "07",
+              "monthName": "JULIO",
+              "title": "IA Integrada + Dossier de Entrega de Casa",
+              "focus": "El dossier tiene fecha fija por la entrega de la casa. La IA entra donde los sistemas ya están limpios.",
+              "weeks": [
+                {
+                  "label": "Semana 1–2 · Jul — FECHA FIJA",
+                  "title": "Dossier de Entrega — Casa",
+                  "tasks": [
+                    { "owner": "G", "text": "Armar el Dossier de entrega para la casa: planos as-built actualizados, manual de mantenimiento básico (instalaciones, impermeabilizantes, acabados), garantías y datos de contacto de proveedores" },
+                    { "owner": "C", "text": "Checklist de pre-entrega: recorrido estructurado 2 semanas antes de la entrega, registro de detalles pendientes con fecha de cierre" },
+                    { "owner": "A", "text": "Acta de entrega y recepción firmada digitalmente (Adobe Sign) — el cliente firma que recibe conforme" }
+                  ]
+                },
+                {
+                  "label": "Semana 3–4 · Jul",
+                  "title": "IA: Gastos, Renders y Portafolio",
+                  "tasks": [
+                    { "owner": "C", "text": "Configurar Gemini + Sheets para captura de tickets por foto — Carlos configura y opera el flujo desde el arranque" },
+                    { "owner": "C", "text": "Plantillas de correos estándar: solicitud de pago, adendum, avance quincenal, notificación de retraso" },
+                    { "owner": "G", "text": "Workflow estándar de Gemini para renders sobre fotos de obra — 5 prompts base documentados" },
+                    { "owner": "G", "text": "Biblioteca de prompts IA para representaciones de proveedores (herrería, carpintería, cancelería)" },
+                    { "owner": "G", "text": "Claude: redactar descripciones de los últimos 5 proyectos para portafolio" }
+                  ]
+                }
+              ]
+            },
+            {
+              "monthNumber": "08",
+              "monthName": "AGOSTO",
+              "title": "Bibliotecas & Suscripciones",
+              "titleBadge": "Carlos limitado — bebé",
+              "focus": "Tareas Guillermo-intensivas. Carlos: solo revisiones cortas desde casa, sin compromisos presenciales.",
+              "weeks": [
+                {
+                  "label": "Semana 1–2 · Ago — Guillermo",
+                  "title": "Biblioteca Revit & Template Avance",
+                  "tasks": [
+                    { "owner": "G", "text": "Biblioteca de Familias Revit reutilizables: elementos que se repiten (ventanas, puertas, escaleras, barandales, detalles de alberca, tensores)" },
+                    { "owner": "G", "text": "Catálogo de muebles en SketchUp + familias equivalentes en Revit — biblioteca unificada de mobiliario reutilizable proyecto a proyecto" },
+                    { "owner": "G", "text": "Template definitivo del avance quincenal en Canva — con espacios pre-mapeados para datos que vienen de Sheets" },
+                    { "owner": "G", "text": "Clasificar y archivar planos finales AutoCAD, Revit y SKP en la estructura del Drive definida en Abril" }
+                  ]
+                },
+                {
+                  "label": "Semana 3–4 · Ago — Guillermo",
+                  "title": "Evaluar Adobe CC & Proveedores",
+                  "tasks": [
+                    { "owner": "G", "text": "Evaluar Adobe Creative Cloud: listar qué pagan hoy (Canva Pro, Adobe Sign, otras). Adobe CC incluye Acrobat Pro + Sign + Photoshop + Illustrator + InDesign. ¿El costo combinado de lo que tienen justifica consolidar en CC?" },
+                    { "owner": "G", "text": "Evaluar proveedores nuevos incorporados en Abril: ¿están funcionando? Ajustar los que no." },
+                    { "owner": "C", "text": "Carlos (desde casa, bajo esfuerzo): verificar que el Sheets de obra se esté alimentando correctamente con el nuevo protocolo de tickets por foto" }
+                  ]
+                }
+              ]
+            },
+            {
+              "monthNumber": "09",
+              "monthName": "SEPTIEMBRE",
+              "title": "Avance Semi-automático & Retrospectiva Q3",
+              "focus": "Carlos retoma ritmo completo. Si Q3 se ejecutó bien, el avance quincenal ya debería generarse casi solo.",
+              "weeks": [
+                {
+                  "label": "Semana 1–2 · Sep — Carlos en casa",
+                  "title": "Marca & Portafolio Digital",
+                  "tasks": [
+                    { "owner": "C", "text": "Portafolio digital profesional en Behance o Houzz — mínimo 8 proyectos con fotografía (retomada en Abr–May) y descripción redactada con Claude" },
+                    { "owner": "C", "text": "LinkedIn GmasG activo: perfil del despacho con proyectos, diferenciadores y arquitectura contemporánea mexicana" },
+                    { "owner": "C", "text": "Estrategia de contenido mínima: 2 publicaciones por mes con proyectos, proceso de diseño o materiales vanguardistas — Carlos la define, Guillermo la ejecuta" }
+                  ]
+                },
+                {
+                  "label": "Semana 3–4 · Sep",
+                  "title": "Automatización del Avance Quincenal",
+                  "tasks": [
+                    { "owner": "G", "text": "Probar Gemini + Drive: leer fotos de carpeta semanal y generar resumen visual automático para el avance" },
+                    { "owner": "C", "text": "Sheets: fórmulas que calculan automáticamente desviaciones y próximos pagos — Carlos no los calcula a mano antes de cada avance" },
+                    { "owner": "A", "text": "Implementar firma electrónica del cliente en avances quincenales. Sin firma del periodo anterior, no se solicita el siguiente pago." }
+                  ]
+                },
+                {
+                  "label": "Semana 3–4 · Sep",
+                  "title": "Cierre Q3 & Retrospectiva",
+                  "tasks": [
+                    { "owner": "A", "text": "Retrospectiva Q3: ¿se cumplieron los 3 objetivos definidos en Junio? Registro honesto." },
+                    { "owner": "C", "text": "Revisar base de datos de costos: ¿se actualizó proyecto a proyecto con clasificación consistente?" },
+                    { "owner": "A", "text": "Definir 3 objetivos concretos y medibles para Q4" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "Q4",
+          "phaseNumber": 3,
+          "quarter": "Q4",
+          "period": "OCTUBRE–NOVIEMBRE 2026",
+          "name": "Consolidación",
+          "color": "guillermo",
+          "months": [
+            {
+              "monthNumber": "10",
+              "monthName": "OCTUBRE",
+              "title": "Catálogo de Detalles & Protocolo Post-entrega",
+              "focus": "El catálogo de detalles es la única herramienta que previene vicios ocultos de forma sistemática.",
+              "weeks": [
+                {
+                  "label": "Semana 1–2 · Oct",
+                  "title": "Catálogo de Detalles Constructivos",
+                  "tasks": [
+                    { "owner": "A", "text": "Listar los vicios ocultos más frecuentes de los últimos 5 proyectos — cruzar con la lista del día de vicios de Junio" },
+                    { "owner": "G", "text": "Generar detalles constructivos en Revit para los 10 problemas más recurrentes — van al paquete ejecutivo de todos los proyectos futuros" },
+                    { "owner": "C", "text": "Protocolo de entrega formal definitivo: checklist de revisión previa + acta firmada + dossier + garantías de proveedores" }
+                  ]
+                },
+                {
+                  "label": "Semana 3–4 · Oct",
+                  "title": "Proceso Post-entrega & Vicios",
+                  "tasks": [
+                    { "owner": "A", "text": "Protocolo de atención a vicios: recepción del reporte / evaluación (¿garantía nuestra o del proveedor?) / tiempo máximo de respuesta / cierre formal" },
+                    { "owner": "C", "text": "Revisitar los últimos 3 proyectos entregados: atender vicios pendientes del año y cerrar la relación formalmente" }
+                  ]
+                }
+              ]
+            },
+            {
+              "monthNumber": "11",
+              "monthName": "NOVIEMBRE",
+              "title": "Transición Revit & Retrospectiva Q4",
+              "focus": "Cerrar el año operativamente. Todo proyecto que arranque en 2027 ya debe usar el proceso completo nuevo.",
+              "weeks": [
+                {
+                  "label": "Semana 1–2 · Nov",
+                  "title": "Transición Total a Revit",
+                  "tasks": [
+                    { "owner": "G", "text": "Fecha límite: todo diseño nuevo que inicie en 2027 arranca directamente en Revit — no en AutoCAD" },
+                    { "owner": "G", "text": "Decisión sobre Adobe CC: con base en la evaluación de Agosto, definir si conviene consolidar suscripciones o mantener lo actual" }
+                  ]
+                },
+                {
+                  "label": "Semana 3–4 · Nov",
+                  "title": "Retrospectiva Q4 & Estado del Sistema",
+                  "tasks": [
+                    { "owner": "A", "text": "Retrospectiva Q4: ¿cuántos de los cambios del año están funcionando como sistema? ¿Cuáles se abandonaron?" },
+                    { "owner": "A", "text": "Auditoría de proveedores 2026: confirmar quiénes entran al 2027 y quiénes no" },
+                    { "owner": "A", "text": "Definir 3 objetivos para Diciembre y plan 2027" }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "CIERRE",
+          "phaseNumber": 4,
+          "quarter": "Cierre",
+          "period": "DICIEMBRE 2026",
+          "name": "Crecimiento",
+          "color": "yellow",
+          "months": [
+            {
+              "monthNumber": "12",
+              "monthName": "DICIEMBRE",
+              "title": "Prospección Activa, Marca & Plan 2027",
+              "focus": "Solo se puede prospectar con credibilidad si el producto, el proceso y la imagen están en orden. Ese es el punto de llegada del año.",
+              "weeks": [
+                {
+                  "label": "Semana 1–2 · Dic",
+                  "title": "Marca & Presencia Digital",
+                  "tasks": [
+                    { "owner": "G", "text": "Ejecutar la estrategia de contenido definida en Septiembre: publicar 2 veces al mes durante Dic con proyectos o materiales vanguardistas" },
+                    { "owner": "G", "text": "Actualizar portafolio en Behance/Houzz con proyectos terminados durante el año" }
+                  ]
+                },
+                {
+                  "label": "Semana 3–4 · Dic",
+                  "title": "Prospección & Cierre Anual",
+                  "tasks": [
+                    { "owner": "A", "text": "Mapa de referencias activas: ¿qué clientes del año pueden generar leads calificados en 2027? Contacto proactivo." },
+                    { "owner": "C", "text": "Evaluar ingreso pasivo: renta de cimbra/maquinaria a otros constructores o consultoría de presupuestos" },
+                    { "owner": "C", "text": "Cierre contable 2026 con contador — la utilidad real del año debe ser un número claro, no una estimación" },
+                    { "owner": "A", "text": "Plan estratégico 2027: ¿aumentar capacidad? ¿primera contratación? ¿nuevo segmento de mercado? Decisión basada en el año que cerraron." }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ownerLegend": [
+        { "code": "C", "label": "Carlos — responsable principal" },
+        { "code": "G", "label": "Guillermo — responsable principal" },
+        { "code": "A", "label": "Ambos — decisión o ejecución conjunta" }
+      ]
+    },
+
+    "06_ia": {
+      "id": "ia",
+      "order": 6,
+      "number": "06",
+      "label": "Stack de IA",
+      "title": { "line1": "Herramientas de IA", "line2": "por caso de uso" },
+      "subtitle": "No hay una sola herramienta que lo hace todo bien. La ventaja de GmasG es el acceso a Google Workspace, lo que convierte a Gemini en el núcleo operativo. Alrededor de eso, cada herramienta tiene su especialidad.",
+      "callout": {
+        "label": "Criterio de selección",
+        "body": "La herramienta correcta no es la más cara ni la más famosa —es la que se integra al flujo real de trabajo sin fricción adicional. Si usarla toma más tiempo del que ahorra, está mal implementada."
+      },
+      "useCases": [
+        { "need": "Captura de tickets y gastos desde foto",                              "tools": ["Gemini"],                "priority": "high",        "justification": "Integración nativa con Google Sheets. Se fotografía el ticket, Gemini extrae monto, proveedor y concepto automáticamente. Elimina el llenado manual de lunes." },
+        { "need": "Renders sobre fotos reales de obra",                                  "tools": ["Gemini Advanced"],        "priority": "high",        "justification": "Ya lo están usando. Formalizar el proceso con prompts estándar. Para cambios de cliente en tiempo real es la herramienta correcta por la integración con Drive." },
+        { "need": "Presentaciones de despacho y avances",                                "tools": ["Canva AI"],               "priority": "high",        "justification": "Magic Design genera estructuras de presentación en segundos. Guillermo adapta con identidad GmasG. Para avances quincenales es la herramienta más rápida." },
+        { "need": "Redacción de contratos, adendums, correos formales",                  "tools": ["Claude"],                 "priority": "high",        "justification": "Es la herramienta con mejor capacidad de redacción formal en español. Para contratos, adendums y correos difíciles con clientes, Claude produce texto profesional sin el tono genérico de otros modelos." },
+        { "need": "Representaciones gráficas para proveedores (herrería, carpintería)",  "tools": ["Gemini", "ChatGPT"],      "priority": "medium",      "justification": "Generar visualizaciones rápidas de lo que se le pide a proveedores informales. Evita que ustedes tengan que modelar en SketchUp para comunicar algo básico." },
+        { "need": "Análisis de presupuestos y desviaciones",                             "tools": ["Gemini en Sheets"],       "priority": "medium",      "justification": "Gemini puede analizar el Excel de obra, identificar partidas con desviación mayor al 10% y generar resumen automático para el avance quincenal. Integración nativa." },
+        { "need": "Descripciones de proyectos para portafolio y redes",                  "tools": ["Claude"],                 "priority": "medium",      "justification": "Dado el brief del proyecto y fotos, Claude genera descripciones profesionales en el tono del despacho. Para LinkedIn, Houzz, o un futuro sitio web." },
+        { "need": "Búsqueda de información técnica constructiva",                        "tools": ["ChatGPT", "Claude"],       "priority": "medium",      "justification": "Especificaciones técnicas, normas, detalles constructivos. Ambos modelos son útiles. Claude para redactar memorias técnicas; ChatGPT para búsqueda rápida." },
+        { "need": "Automatización del avance quincenal completo",                       "tools": ["Gemini + Sheets"],        "priority": "next-stage",  "justification": "Meta a 3-4 meses: Gemini toma datos del Sheets + fotos del Drive y genera el borrador del avance quincenal automáticamente. Guillermo sólo revisa y envía." },
+        { "need": "Organización del Drive (archivos sin clasificar)",                   "tools": ["Gemini en Drive"],        "priority": "next-stage",  "justification": "Gemini puede ayudar a clasificar y sugerir estructura de carpetas. Pero primero hay que definir la arquitectura de información manualmente —IA no puede hacer eso por ustedes." }
+      ],
+      "stackLayers": [
+        {
+          "title": "Núcleo Operativo",
+          "color": "carlos",
+          "items": [
+            { "tone": "ok", "name": "Google Workspace", "description": "El centro. Todo vive aquí: Drive, Sheets, Docs, Gmail, Forms." },
+            { "tone": "ok", "name": "Gemini Advanced",  "description": "IA integrada al Workspace. Automatización de gastos, renders, análisis." },
+            { "tone": "ok", "name": "Adobe Sign",       "description": "Firma digital. Planos, catálogos, contratos, actas de entrega." }
+          ]
+        },
+        {
+          "title": "Diseño & Presentación",
+          "color": "guillermo",
+          "items": [
+            { "tone": "ok",      "name": "Canva Pro",            "description": "Presentaciones, avances quincenales, moodboards, catálogos visuales." },
+            { "tone": "ok",      "name": "Revit + SketchUp",     "description": "Mantener. Son el estándar del despacho." },
+            { "tone": "warning", "name": "Midjourney / DALL-E",  "description": "Para visualizaciones conceptuales de alto impacto con clientes." }
+          ]
+        },
+        {
+          "title": "Comunicación & Redacción",
+          "color": "accent",
+          "items": [
+            { "tone": "ok",      "name": "Claude",     "description": "Contratos, adendums, correos difíciles, descripciones de portafolio." },
+            { "tone": "warning", "name": "ChatGPT",    "description": "Consultas técnicas rápidas, búsqueda de normativa, especificaciones." },
+            { "tone": "warning", "name": "Notion AI",  "description": "A evaluar para reemplazar el Día a Día de Sheets con mayor flexibilidad." }
+          ]
+        }
+      ],
+      "closingNote": {
+        "label": "Una nota sobre la integración de IA",
+        "body": "El error más común al adoptar IA es querer automatizar todo antes de tener procesos manuales que funcionen. La IA amplifica lo que ya existe —si el proceso es caótico, la IA produce caos más rápido. La secuencia correcta: primero definir el proceso, luego estandarizarlo, luego automatizarlo con IA. Por eso el mes 1 es estructura y el mes 2 es automatización."
+      }
+    },
+
+    "07_trailcam": {
+      "id": "trailcam",
+      "order": 7,
+      "number": "07",
+      "label": "TrailCam",
+      "status": "draft",
+      "title": { "line1": "TrailCam", "line2": "por definir" },
+      "subtitle": "Esta sección está reservada para la herramienta TrailCam. Su funcionamiento, alcance e integración al flujo de GmasG están pendientes de definición.",
+      "placeholder": {
+        "tag": "En definición",
+        "heading": "TrailCam",
+        "body": "Pendiente de definir: ¿qué problema resuelve, quién lo opera, cómo se integra al flujo de obra y en qué etapa del proceso entra?",
+        "stamp": "SECCIÓN POR COMPLETAR"
+      }
+    },
+
+    "08_dashboard": {
+      "id": "dashboard",
+      "order": 8,
+      "number": "08",
+      "label": "Dashboard",
+      "status": "draft",
+      "title": { "line1": "Dashboard", "line2": "por definir" },
+      "subtitle": "Esta sección está reservada para el Dashboard operativo de GmasG. Su estructura, métricas y fuentes de datos están pendientes de definición.",
+      "placeholder": {
+        "tag": "En definición",
+        "heading": "Dashboard",
+        "body": "Pendiente de definir: ¿qué métricas se muestran, con qué frecuencia se actualiza, quién lo lee y qué decisiones habilita? Posibles fuentes: Google Sheets de obra, flujogramas, avances quincenales, control de mano de obra.",
+        "stamp": "SECCIÓN POR COMPLETAR"
+      }
+    }
+  }
+}
